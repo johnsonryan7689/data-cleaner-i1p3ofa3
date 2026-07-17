@@ -1,0 +1,2 @@
+# data-cleaner-i1p3ofa3
+Small toolkit for transforming spreadsheets into clean records.
